@@ -1,4 +1,4 @@
-# The Fractured Flag and Drift Circuit
+# Uncharted wilds
 
 Lead the Horizon crew as Captain Valeria, explore a solar system, and answer alien challenges from the ship’s cockpit. Each destination has a five-ship tactics duel on a 9 × 9 board. Play against the computer or share the keyboard and mouse in a local duel.
 
@@ -111,11 +111,11 @@ Get-ChildItem tests -Filter '*_test.gd' | Sort-Object Name | ForEach-Object {
 
 ~~~powershell
 New-Item -ItemType Directory -Force builds/windows, builds/web
-godot --headless --path . --export-release Windows builds/windows/FracturedFlag.exe
+godot --headless --path . --export-release Windows builds/windows/UnchartedWilds.exe
 godot --headless --path . --export-release Web builds/web/index.html
 ~~~
 
-On Windows, keep the exported `FracturedFlag.pck` beside the executable. For the browser build, run `python -m http.server 8080 --directory builds/web` and open [localhost:8080](http://localhost:8080/). The Web preset uses a single-threaded export.
+On Windows, keep the exported `UnchartedWilds.pck` beside the executable. For the browser build, run `python -m http.server 8080 --directory builds/web` and open [localhost:8080](http://localhost:8080/). The Web preset uses a single-threaded export.
 
 ## Credits
 
